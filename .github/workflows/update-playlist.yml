@@ -10,6 +10,10 @@ on:
       - 'tools/update-playlist.mjs'
       - '.github/workflows/update-playlist.yml'
 
+concurrency:
+  group: update-playlist
+  cancel-in-progress: false
+
 permissions:
   contents: write
 
@@ -36,6 +40,7 @@ jobs:
             echo "内容无变化，跳过提交"
           else
             git commit -m "chore: 自动更新并校验直播源 $(date -u +%Y-%m-%dT%H:%MZ)"
+            git pull --rebase --autostash origin main || true
             git push
           fi
 
