@@ -1,0 +1,31 @@
+{
+  "updatedAt": "2026-11-29T10:20:01.988Z",
+  "sources": [
+    "https://iptv-org.github.io/iptv/countries/cn.m3u",
+    "https://iptv-org.github.io/iptv/languages/zho.m3u"
+  ],
+  "fetched": 368,
+  "deduped": 225,
+  "alive": 223,
+  "dead": 2,
+  "keepRate": 99,
+  "byGroup": {
+    "央视": 40,
+    "卫视": 11,
+    "省级": 53,
+    "新闻": 26,
+    "其他": 93
+  },
+  "deadSample": [
+    {
+      "name": "Dragon TV International",
+      "url": "https://restream.pdtvhd.com/memfs/0b1b95c9-3543-4af9-9fdb-cf45f1602f17.m3u8",
+      "status": 404
+    },
+    {
+      "name": "HomePlus",
+      "url": "https://homeplushls.wns.live/hls/stream.m3u8",
+      "status": 404
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+name: update-playlist
+
+on:
+  schedule:
+    # 每天 03:17 UTC = 北京时间 11:17
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+  push:
+    paths:
+      - 'tools/update-playlist.mjs'
+      - '.github/workflows/update-playlist.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: 抓取 + 去重 + 校验 + 重建页面
+        run: node tools/update-playlist.mjs
+
+      - name: 有变化才提交
+        run: |
+          git config user.name "tv-source-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add live.m3u channels.json index.html
+          if git diff --cached --quiet; then
+            echo "内容无变化，跳过提交"
+          else
+            git commit -m "chore: 自动更新并校验直播源 $(date -u +%Y-%m-%dT%H:%MZ)"
+            git push
+          fi
+
+      - name: 输出本次结果摘要
+        run: |
+          echo "### 本次更新结果" >> $GITHUB_STEP_SUMMARY
+          node -e "const j=require('./channels.json');console.log('时间:',j.updatedAt);console.log('抓取:',j.fetched,'去重:',j.deduped,'可用:',j.alive,'剔除:',j.dead,'保留率:',j.keepRate+'%');console.log('分组:',JSON.stringify(j.byGroup))" >> $GITHUB_STEP_SUMMARY
