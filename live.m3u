@@ -439,6 +439,8 @@ http://stream2.xiancity.cn/xatv3/playlist.m3u8
 http://stream2.xiancity.cn/xatv5/playlist.m3u8
 #EXTINF:-1 group-title="其他",Xuzhou Economic Life Channel (1080p)
 http://223.110.245.167/ott.js.chinamobile.com/PLTV/3/224/3221225947/index.m3u8
+#EXTINF:-1 tvg-logo="https://www.tvchinese.net/uploads/tv/ybtv2.jpg" group-title="其他",Yanbian Cinese Comprehensive Channel [Not 24/7]
+https://srs.iybtv.cn/video/YBTV11/index.m3u8
 #EXTINF:-1 tvg-logo="https://www.tvchinese.net/uploads/tv/ycsxggpd.jpg" group-title="其他",Yichang Sanxia General Channel
 https://liveplay.ycrmt.cn/sxgd/zhpd.m3u8
 #EXTINF:-1 tvg-logo="https://www.tvchinese.net/uploads/tv/ycsxlysh.jpg" group-title="其他",Yichang Sanxia Travel & Life Channel
