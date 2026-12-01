@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-11-30T13:56:58.000Z",
+  "updatedAt": "2026-12-01T21:28:54.682Z",
   "sources": [
     "https://iptv-org.github.io/iptv/countries/cn.m3u",
     "https://iptv-org.github.io/iptv/languages/zho.m3u"
   ],
   "fetched": 370,
   "deduped": 226,
-  "alive": 224,
-  "dead": 2,
-  "keepRate": 99,
+  "alive": 220,
+  "dead": 6,
+  "keepRate": 97,
   "byGroup": {
     "央视": 40,
     "卫视": 11,
-    "省级": 53,
+    "省级": 52,
     "新闻": 26,
-    "其他": 94
+    "其他": 91
   },
   "deadSample": [
     {
@@ -25,6 +25,26 @@
     {
       "name": "HomePlus",
       "url": "https://homeplushls.wns.live/hls/stream.m3u8",
+      "status": 404
+    },
+    {
+      "name": "Hunan Economy Channel",
+      "url": "https://p8.vzan.com/slowlive/415983998730568937/live.m3u8",
+      "status": 404
+    },
+    {
+      "name": "God Stands Kids Club TV Chinese",
+      "url": "https://online.godstands.tv:5443/WebRTCApp/streams/KidsChinese.m3u8",
+      "status": 404
+    },
+    {
+      "name": "God Stands TV Chinese",
+      "url": "https://online.godstands.tv:5443/WebRTCApp/streams/chineselive.m3u8",
+      "status": 404
+    },
+    {
+      "name": "Love Nature (1080p)",
+      "url": "https://aegis-cloudfront-1.tubi.video/6d6d0f24-8445-4b4c-bdf6-44f9e38beaa4/playlist.m3u8",
       "status": 404
     }
   ]
