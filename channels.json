@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-07T13:46:47.843Z",
+  "updatedAt": "2026-12-08T14:39:38.697Z",
   "sources": [
     "https://iptv-org.github.io/iptv/countries/cn.m3u",
     "https://iptv-org.github.io/iptv/languages/zho.m3u"
   ],
-  "fetched": 379,
-  "deduped": 232,
-  "alive": 229,
+  "fetched": 383,
+  "deduped": 234,
+  "alive": 231,
   "dead": 3,
   "keepRate": 99,
   "byGroup": {
     "央视": 40,
     "卫视": 11,
-    "省级": 56,
+    "省级": 57,
     "新闻": 26,
-    "其他": 96
+    "其他": 97
   },
   "deadSample": [
     {
