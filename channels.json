@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-08T14:39:38.697Z",
+  "updatedAt": "2026-12-09T16:59:22.870Z",
   "sources": [
     "https://iptv-org.github.io/iptv/countries/cn.m3u",
     "https://iptv-org.github.io/iptv/languages/zho.m3u"
   ],
   "fetched": 383,
   "deduped": 234,
-  "alive": 231,
-  "dead": 3,
-  "keepRate": 99,
+  "alive": 230,
+  "dead": 4,
+  "keepRate": 98,
   "byGroup": {
     "央视": 40,
     "卫视": 11,
     "省级": 57,
     "新闻": 26,
-    "其他": 97
+    "其他": 96
   },
   "deadSample": [
     {
@@ -25,6 +25,11 @@
     {
       "name": "HomePlus",
       "url": "https://homeplushls.wns.live/hls/stream.m3u8",
+      "status": 404
+    },
+    {
+      "name": "LLBN TV Chinese (480p)",
+      "url": "https://brightstar-chinese-pull-secure.akamaized.net/brightstarchinese/stream.m3u8",
       "status": 404
     },
     {
