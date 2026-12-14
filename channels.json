@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-13T17:58:51.637Z",
+  "updatedAt": "2026-12-14T19:35:52.953Z",
   "sources": [
     "https://iptv-org.github.io/iptv/countries/cn.m3u",
     "https://iptv-org.github.io/iptv/languages/zho.m3u"
   ],
   "fetched": 383,
   "deduped": 234,
-  "alive": 230,
-  "dead": 4,
-  "keepRate": 98,
+  "alive": 228,
+  "dead": 6,
+  "keepRate": 97,
   "byGroup": {
     "央视": 40,
-    "卫视": 11,
+    "卫视": 10,
     "省级": 57,
     "新闻": 26,
-    "其他": 96
+    "其他": 95
   },
   "deadSample": [
     {
@@ -23,8 +23,18 @@
       "status": 404
     },
     {
+      "name": "Guangdong Satellite TV",
+      "url": "https://h5cul1yar48um3t.wcetv.com/hls/gdsatellite.m3u8",
+      "status": 404
+    },
+    {
       "name": "HomePlus",
       "url": "https://homeplushls.wns.live/hls/stream.m3u8",
+      "status": 404
+    },
+    {
+      "name": "Hakka TV",
+      "url": "https://h5cul1yar48um3t.wcetv.com/hls/hakkatv.m3u8",
       "status": 404
     },
     {
