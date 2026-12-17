@@ -119,8 +119,8 @@ https://h5cul1yar48um3t.wcetv.com/hls/gdtv.m3u8
 http://111.59.24.227:8181/tsfile/live/1001_1.m3u8?authid=0&key=txiptv&playlive=1
 #EXTINF:-1 tvg-logo="https://i.imgur.com/nkcKCdr.png" group-title="省级",Guizhou TV (576p)
 http://183.207.248.71/gitv/live1/G_GUIZHOU/G_GUIZHOU
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Z5Ppzbi.png" group-title="省级",Hebei TV (2160p)
-https://event.pull.hebtv.com/live/live101.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Z5Ppzbi.png" group-title="省级",Hebei TV (540p)
+https://restream.pdtvhd.com/memfs/1db8c005-9365-4b32-94a4-3736987b5646.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/9fj1uba.png" group-title="省级",Heilongjiang TV (1080p)
 http://223.110.245.161/ott.js.chinamobile.com/PLTV/3/224/3221227492/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/jaIdkbz.png" group-title="省级",Hong Kong International Business Channel (1080p) [Geo-blocked]
