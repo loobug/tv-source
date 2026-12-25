@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-24T10:38:05.161Z",
+  "updatedAt": "2026-12-25T10:46:14.675Z",
   "sources": [
     "https://iptv-org.github.io/iptv/countries/cn.m3u",
     "https://iptv-org.github.io/iptv/languages/zho.m3u"
   ],
-  "fetched": 384,
-  "deduped": 234,
-  "alive": 229,
-  "dead": 5,
-  "keepRate": 98,
+  "fetched": 396,
+  "deduped": 246,
+  "alive": 239,
+  "dead": 7,
+  "keepRate": 97,
   "byGroup": {
     "央视": 40,
     "卫视": 10,
     "省级": 57,
-    "新闻": 26,
-    "其他": 96
+    "新闻": 27,
+    "其他": 105
   },
   "deadSample": [
     {
@@ -40,6 +40,16 @@
     {
       "name": "LLBN TV Chinese (480p)",
       "url": "https://brightstar-chinese-pull-secure.akamaized.net/brightstarchinese/stream.m3u8",
+      "status": 404
+    },
+    {
+      "name": "now Baogu Movies",
+      "url": "http://70.39.201.210/gatt/?id=gat%3A%3Anow-baogu-y",
+      "status": 404
+    },
+    {
+      "name": "now Chinese Drama Channel",
+      "url": "http://70.39.201.210/gatt/?id=gat%3A%3Anow-chinese-drama",
       "status": 404
     }
   ]
