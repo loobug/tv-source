@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-25T10:46:14.675Z",
+  "updatedAt": "2026-12-26T10:15:51.336Z",
   "sources": [
     "https://iptv-org.github.io/iptv/countries/cn.m3u",
     "https://iptv-org.github.io/iptv/languages/zho.m3u"
   ],
-  "fetched": 396,
-  "deduped": 246,
-  "alive": 239,
-  "dead": 7,
-  "keepRate": 97,
+  "fetched": 395,
+  "deduped": 245,
+  "alive": 229,
+  "dead": 16,
+  "keepRate": 93,
   "byGroup": {
     "央视": 40,
     "卫视": 10,
-    "省级": 57,
+    "省级": 56,
     "新闻": 27,
-    "其他": 105
+    "其他": 96
   },
   "deadSample": [
     {
@@ -33,6 +33,26 @@
       "status": 404
     },
     {
+      "name": "Celestial Classic Movies",
+      "url": "http://70.39.201.210/gatt?id=gat%3A%3Acccm",
+      "status": 404
+    },
+    {
+      "name": "CTi Entertainment",
+      "url": "http://70.39.201.210/gatt?id=gat%3A%3Acti-yule",
+      "status": 404
+    },
+    {
+      "name": "EBC Movie",
+      "url": "http://70.39.201.210/gatt?id=gat%3A%3Aebc-movie",
+      "status": 404
+    },
+    {
+      "name": "EBC Variety",
+      "url": "http://70.39.201.210/gatt?id=gat%3A%3Aebc-metro",
+      "status": 404
+    },
+    {
       "name": "Hakka TV",
       "url": "https://h5cul1yar48um3t.wcetv.com/hls/hakkatv.m3u8",
       "status": 404
@@ -44,12 +64,37 @@
     },
     {
       "name": "now Baogu Movies",
-      "url": "http://70.39.201.210/gatt/?id=gat%3A%3Anow-baogu-y",
+      "url": "http://70.39.201.210/gatt?id=gat%3A%3Anow-baogu-y",
       "status": 404
     },
     {
       "name": "now Chinese Drama Channel",
-      "url": "http://70.39.201.210/gatt/?id=gat%3A%3Anow-chinese-drama",
+      "url": "http://70.39.201.210/gatt?id=gat%3A%3Anow-chinese-drama",
+      "status": 404
+    },
+    {
+      "name": "Videoland Drama",
+      "url": "http://70.39.201.210/gatt?id=gat%3A%3Avideoland-drama",
+      "status": 404
+    },
+    {
+      "name": "Videoland Max TV",
+      "url": "http://70.39.201.210/gatt?id=gat%3A%3Avideoland-yule",
+      "status": 404
+    },
+    {
+      "name": "Videoland Movie",
+      "url": "http://70.39.201.210/gatt?id=gat%3A%3Avideoland-movie",
+      "status": 404
+    },
+    {
+      "name": "Videoland Sports",
+      "url": "http://70.39.201.210/gatt?id=gat%3A%3Avideoland-sport",
+      "status": 404
+    },
+    {
+      "name": "ViuTVsix",
+      "url": "http://70.39.201.210/gatt?id=gat%3A%3Aviutv6",
       "status": 404
     }
   ]
