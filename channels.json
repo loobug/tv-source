@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-28T11:49:50.590Z",
+  "updatedAt": "2026-12-29T11:17:38.375Z",
   "sources": [
     "https://iptv-org.github.io/iptv/countries/cn.m3u",
     "https://iptv-org.github.io/iptv/languages/zho.m3u"
   ],
   "fetched": 397,
   "deduped": 246,
-  "alive": 229,
-  "dead": 17,
+  "alive": 230,
+  "dead": 16,
   "keepRate": 93,
   "byGroup": {
     "央视": 40,
     "卫视": 10,
     "省级": 56,
     "新闻": 27,
-    "其他": 96
+    "其他": 97
   },
   "deadSample": [
     {
@@ -40,11 +40,6 @@
     {
       "name": "CTi Entertainment",
       "url": "http://70.39.201.210/gatt?id=gat%3A%3Acti-yule",
-      "status": 404
-    },
-    {
-      "name": "DAAI TV",
-      "url": "https://pull.daaiplus.com/live-DAAIPLUS/live-DAAIPLUS_HD.m3u8",
       "status": 404
     },
     {
