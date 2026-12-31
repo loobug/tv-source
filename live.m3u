@@ -293,6 +293,8 @@ https://d3e05csss9c272.cloudfront.net/out/v1/f0bf71c57581470fb9379f603e8f5d83/CG
 https://cdn.qd.je/163189/ch8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Mediacorp_Channel_U_2023.svg/960px-Mediacorp_Channel_U_2023.svg.png" group-title="其他",Channel U (720p)
 https://cdn.qd.je/163189/chu
+#EXTINF:-1 tvg-logo="https://i.imgur.com/S7GlCi4.png" group-title="其他",Chaozhou Comprehensive Channel
+http://27.41.251.17:1080/hls/503/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/8YIrgB7.png" group-title="其他",Chaozhou Public Channel
 http://113.64.146.48:1688/hls/4/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/AuiVcyh.png" group-title="其他",CHC Action (1080p)
@@ -343,6 +345,8 @@ http://111.59.139.85:11888/tsfile/live/1217_1.m3u8?key=txiptv
 http://183.207.248.71/cntv/live1/fengshanggw/fengshanggw
 #EXTINF:-1 tvg-logo="https://i.imgur.com/HBT2o0I.png" group-title="其他",FTV One (720p) [Not 24/7]
 http://seb.sason.top/ptv/ftv.php?id=dy
+#EXTINF:-1 tvg-logo="https://i.imgur.com/7qpMDZx.png" group-title="其他",Global Travel Channel
+http://120.76.248.139/live/bfgd/4200000147.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/FxDBbpz.jpeg" group-title="其他",God Stands Kids Club TV Chinese
 https://online.godstands.tv:5443/WebRTCApp/streams/KidsChinese.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/EO6cYUI.png" group-title="其他",God Stands TV Chinese
